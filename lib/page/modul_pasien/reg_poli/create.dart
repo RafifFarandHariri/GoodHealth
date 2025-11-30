@@ -45,8 +45,6 @@ class _CreatePageState extends State<CreatePage> {
             ),
           ),
         ),
-        //bottomNavigationBar:
-           // largetButton(label: "SIMPAN", onPressed: save_poli_tes()));
           bottomNavigationBar: ElevatedButton(onPressed: saveRegisPoli, child: Text('Simpan'),));
   }
 
